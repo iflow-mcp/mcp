@@ -1,5 +1,5 @@
 {
-  "name": "@baidumap/mcp-server-baidu-map",
+  "name": "@iflow-mcp/mcp-server-baidu-map",
   "version": "1.0.3",
   "description": "MCP server for using the Baidu Map API",
   "license": "MIT",
